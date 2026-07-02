@@ -1,0 +1,16 @@
+{
+  "name": "problem1",
+  "version": "1.0.0",
+  "description": "Three unique implementations of a function that returns the summation from 1 to `n`.",
+  "main": "index.js",
+  "scripts": {
+    "test": "jest",
+    "start": "node index.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "jest": "^30.4.2"
+  }
+}

@@ -1,0 +1,11 @@
+# Dependencies
+node_modules/
+
+# Debug logs
+npm-debug.log*
+
+# OS Files
+.DS_Store
+
+# IDEs
+.vscode/

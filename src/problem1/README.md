@@ -10,7 +10,7 @@ sum_to_n(5) === 1 + 2 + 3 + 4 + 5 === 15
 
 ### A — Mathematical Formula
 
-Uses the closed-form formula `n * (n + 1) / 2` derived from Gauss's summation.
+Uses the closed-form formula n * (n + 1) / 2 derived from Gauss's summation. It includes a guard clause to safely handle zero and negative inputs before running the equation.
 
 ### B — Iterative Loop
 
@@ -39,20 +39,36 @@ All three implementations include the following validations:
 
 If `n <= 0`, the functions return `0`.
 
+## Project Structure
+
+├── sum.js          # Main implementations with Big O documentation
+└── sum.test.js     # Comprehensive Jest unit test suite
+
 ## Usage
 
 ```js
-const { sum_to_n_a, sum_to_n_b, sum_to_n_c } = require("./index");
+const { sum_to_n_a, sum_to_n_b, sum_to_n_c } = require("./sum");
 
 sum_to_n_a(5);  // 15
 sum_to_n_b(10); // 55
 sum_to_n_c(100); // 5050
 ```
 
-## Run
+Testing & Verification
+Instead of manual console.log checks, this project utilizes Jest to run an automated test suite that asserts the validity of all three implementations across happy paths, edge cases, and custom error boundaries.
+
+Installation
+Ensure dependencies are installed before running tests:
 
 ```bash
-node index.js
+npm install
+```
+
+Run Tests
+Execute the unit tests in your terminal:
+
+```bash
+npm test
 ```
 
 ## Which One Should You Use?
